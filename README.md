@@ -18,6 +18,7 @@ python -m unittest -v test_calculator.py
 
 - Build: compile Python files
 - Test: run unit tests
-- Deploy: copy program to deploy folder and run it
+- Deploy: copy program to C:\deploy\PyJen010 and run it
 
 The pipeline runs automatically when code is pushed to GitHub (GitHub webhook).
+
