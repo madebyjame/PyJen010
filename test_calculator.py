@@ -15,6 +15,9 @@ class TestCalculator(unittest.TestCase):
     def test_add_float(self):
         self.assertAlmostEqual(add(1.5, 2.25), 3.75)
 
+    def test_add_large(self):
+        self.assertEqual(add(1000000, 2500000), 3500000)
+
 
 if __name__ == "__main__":
     unittest.main()
